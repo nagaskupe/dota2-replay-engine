@@ -1,0 +1,14 @@
+# Protected artifacts store their expected SHA256 over LF bytes. Keep text
+# checkout byte-identical on Windows so hash checks do not see CRLF changes.
+* text=auto eol=lf
+
+# Binary evidence must never be normalized.
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.jar binary
+*.dem binary

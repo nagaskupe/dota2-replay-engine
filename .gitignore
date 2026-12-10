@@ -1,0 +1,8 @@
+target/
+data/
+out/
+*.dem
+*.dem.bz2
+*.log
+.idea/
+.vscode/
